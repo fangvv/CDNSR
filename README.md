@@ -181,6 +181,7 @@ If you find CDNSR useful or relevant to your project and research, please kindly
   booktitle={ICASSP 2023-2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
   pages={1--5},
   year={2023},
+  doi={10.1109/icassp49357.2023.10096521},
   organization={IEEE}
 }
 ```
